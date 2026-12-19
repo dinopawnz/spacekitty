@@ -1,0 +1,13 @@
+<!--
+  SPACEKITTY 11 (realistic, brighter) - SpaceKitty herself: cat-ear bucket hat, galaxy outfit, blowing a kiss (about 19 m tall with its pedestal).
+  Place it anywhere in the world. SIZE scales the whole statue (1 = 19 m). It's solid - you can walk round it.
+-->
+<m-group id="spacekitty7">
+  <m-model id="spacekitty7-statue" src="https://raw.githubusercontent.com/dinopawnz/spacekitty/main/spacekitty11.glb?v=1" collide="true" sx="1" sy="1" sz="1"></m-model>
+</m-group>
+<script>
+  // SIZE: change this one number to make the statue bigger or smaller (1 = about 19 m tall).
+  const SIZE = 1;
+  const m = document.getElementById("spacekitty7-statue");
+  ["sx", "sy", "sz"].forEach((a) => m.setAttribute(a, String(SIZE)));
+</script>
